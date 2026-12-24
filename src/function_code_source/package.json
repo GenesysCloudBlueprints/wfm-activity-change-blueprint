@@ -9,7 +9,7 @@
     "start": "node handler.js"
   },
   "dependencies": {
-    "axios": "^1.6.0",
+    "axios": "^1.23.0",
     "purecloud-platform-client-v2": "^193.0.0"
   },
   "keywords": [],
